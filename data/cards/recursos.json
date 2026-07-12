@@ -1,0 +1,52 @@
+[
+  {
+    "id": "recurso-agua",
+    "name": "Água",
+    "type": "Recurso",
+    "image": "/cards/recursos/agua.jpeg",
+    "text": "+1 Recurso",
+    "effectType": "gainResource",
+    "effectValue": { "amount": 1 },
+    "copiesInDeck": 4
+  },
+  {
+    "id": "recurso-habitat",
+    "name": "Habitat",
+    "type": "Recurso",
+    "image": "/cards/recursos/habitat.jpeg",
+    "text": "+1 Recurso",
+    "effectType": "gainResource",
+    "effectValue": { "amount": 1 },
+    "copiesInDeck": 4
+  },
+  {
+    "id": "recurso-pesquisa",
+    "name": "Pesquisa",
+    "type": "Recurso",
+    "image": "/cards/recursos/pesquisa.jpeg",
+    "text": "+1 Recurso",
+    "effectType": "gainResource",
+    "effectValue": { "amount": 1 },
+    "copiesInDeck": 4
+  },
+  {
+    "id": "recurso-financiamento",
+    "name": "Financiamento",
+    "type": "Recurso",
+    "image": "/cards/recursos/financiamento.jpeg",
+    "text": "+1 Recurso",
+    "effectType": "gainResource",
+    "effectValue": { "amount": 1 },
+    "copiesInDeck": 4
+  },
+  {
+    "id": "recurso-alimento",
+    "name": "Alimento",
+    "type": "Recurso",
+    "image": "/cards/recursos/alimento.jpeg",
+    "text": "+1 Recurso",
+    "effectType": "gainResource",
+    "effectValue": { "amount": 1 },
+    "copiesInDeck": 4
+  }
+]

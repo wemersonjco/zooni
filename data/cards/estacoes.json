@@ -1,0 +1,50 @@
+[
+  {
+    "id": "estacao-primavera",
+    "name": "Primavera",
+    "type": "EstacaoDoAno",
+    "image": "/cards/estacoes/primavera.jpeg",
+    "text": "Uma vez por rodada, cada jogador pode recuperar 1 carta do descarte para a mão.",
+    "effectType": "recoverFromDiscard",
+    "effectTrigger": "OnSeasonChange",
+    "effectTarget": "bothPlayers",
+    "effectValue": { "count": 1, "frequency": "oncePerRound", "source": "discard", "destination": "hand" },
+    "effectDuration": "AteProximaEstacao"
+  },
+  {
+    "id": "estacao-verao",
+    "name": "Verão",
+    "type": "EstacaoDoAno",
+    "image": "/cards/estacoes/verao.jpeg",
+    "text": "Animais geradores produzem +1 Recurso.",
+    "effectType": "resourceProductionModifier",
+    "effectTrigger": "OnSeasonChange",
+    "effectTarget": "bothPlayers",
+    "effectValue": { "appliesTo": "animaisGeradores", "amount": 1 },
+    "effectDuration": "AteProximaEstacao"
+  },
+  {
+    "id": "estacao-outono",
+    "name": "Outono",
+    "type": "EstacaoDoAno",
+    "image": "/cards/estacoes/outono.jpeg",
+    "text": "O custo de entrada de todos os animais é reduzido em 1 sacrifício (mínimo 0).",
+    "effectType": "entryCostModifier",
+    "effectTrigger": "OnSeasonChange",
+    "effectTarget": "bothPlayers",
+    "effectValue": { "amount": -1, "min": 0 },
+    "effectDuration": "AteProximaEstacao"
+  },
+  {
+    "id": "estacao-inverno",
+    "name": "Inverno",
+    "type": "EstacaoDoAno",
+    "image": "/cards/estacoes/inverno.jpeg",
+    "text": "Todos os animais recebem -1 Impacto (mínimo 1).",
+    "effectType": "statModifier",
+    "effectTrigger": "OnSeasonChange",
+    "effectTarget": "bothPlayers",
+    "effectValue": { "stat": "impacto", "amount": -1, "min": 1 },
+    "effectDuration": "AteProximaEstacao"
+  }
+]

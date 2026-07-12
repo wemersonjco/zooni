@@ -1,0 +1,362 @@
+[
+  {
+    "id": "animal-onca-pintada",
+    "number": "001/012",
+    "name": "Onça-pintada",
+    "scientificName": "Panthera onca",
+    "type": "Animal",
+    "classe": "Predador",
+    "porte": "Grande",
+    "bioma": "Floresta",
+    "statusIUCN": "NT",
+    "impacto": 4,
+    "vida": null,
+    "cost": 2,
+    "rarity": "Raro",
+    "image": "/cards/animais/onca-pintada.jpeg",
+    "imageAlt": "/cards/animais/onca-pintada-alt.jpeg",
+    "flavor": "O silêncio da floresta é apenas o anúncio de sua chegada.",
+    "entradaEmJogo": "Sacrifique 2 animais da sua Linha de Ação. Os animais sacrificados são enviados ao descarte. A Onça-pintada entra na posição ocupada por um dos animais sacrificados, à sua escolha.",
+    "abilities": [
+      {
+        "name": "Predador de Emboscada",
+        "text": "A Onça-pintada pode declarar ataques contra a Reserva adversária estando na Linha de Campo ou na Linha de Ação.",
+        "effectType": "modifyAttackSource",
+        "effectTrigger": "OnAttack",
+        "effectTarget": "self",
+        "effectValue": { "allowAttackFromCampo": true, "allowAttackFromAcao": true },
+        "effectDuration": "Permanente"
+      }
+    ]
+  },
+  {
+    "id": "animal-rinoceronte-negro",
+    "number": "002/012",
+    "name": "Rinoceronte-negro",
+    "scientificName": "Diceros bicornis",
+    "type": "Animal",
+    "classe": "Herbívoro",
+    "porte": "Grande",
+    "bioma": "Savana",
+    "statusIUCN": "CR",
+    "impacto": 4,
+    "vida": null,
+    "cost": 2,
+    "rarity": "Raro",
+    "image": "/cards/animais/rinoceronte-negro.jpeg",
+    "imageAlt": null,
+    "flavor": "A força da natureza também sabe romper muralhas.",
+    "entradaEmJogo": "Sacrifique 2 animais da sua Linha de Ação. Os animais sacrificados são enviados ao descarte. O Rinoceronte-negro entra na posição ocupada por um dos animais sacrificados, à sua escolha.",
+    "abilities": [
+      {
+        "name": "Quebra-Muralhas",
+        "text": "Enquanto a Reserva adversária possuir Defesa, os ataques do Rinoceronte-negro devem ser direcionados à Defesa; todo o seu Impacto é aplicado exclusivamente contra ela. Somente quando a Defesa da Reserva estiver em 0 ele poderá atacar a Vida da Reserva.",
+        "effectType": "forceAttackTarget",
+        "effectTrigger": "OnAttack",
+        "effectTarget": "opponentReserve",
+        "effectValue": { "whileDefesaGreaterThanZero": "Defesa", "whenDefesaIsZero": "Vida" },
+        "effectDuration": "Permanente"
+      }
+    ]
+  },
+  {
+    "id": "animal-panda-gigante",
+    "number": "003/012",
+    "name": "Panda-gigante",
+    "scientificName": "Ailuropoda melanoleuca",
+    "type": "Animal",
+    "classe": "Defensor",
+    "porte": "Grande",
+    "bioma": "Floresta de Bambu",
+    "statusIUCN": "VU",
+    "impacto": 3,
+    "vida": null,
+    "cost": 2,
+    "rarity": "Raro",
+    "image": "/cards/animais/panda-gigante.jpeg",
+    "imageAlt": "/cards/animais/panda-gigante-alt.jpeg",
+    "flavor": "Proteger um símbolo é preservar uma esperança.",
+    "entradaEmJogo": "Sacrifique 2 animais da sua Linha de Ação. Os animais sacrificados são enviados ao descarte. O Panda-gigante entra na posição ocupada por um dos animais sacrificados, à sua escolha.",
+    "abilities": [
+      {
+        "name": "Ícone da Conservação",
+        "text": "Ao entrar em jogo, procure 1 Construção em seu Deck Principal, revele-a e coloque-a em sua mão. Em seguida, embaralhe o Deck Principal.",
+        "effectType": "tutorCard",
+        "effectTrigger": "OnPlay",
+        "effectTarget": "ownDeckPrincipal",
+        "effectValue": { "cardType": "Construção", "count": 1, "destination": "hand", "reveal": true, "shuffleAfter": true },
+        "effectDuration": "Instantâneo"
+      }
+    ]
+  },
+  {
+    "id": "animal-leopardo-das-neves",
+    "number": "004/012",
+    "name": "Leopardo-das-neves",
+    "scientificName": "Panthera uncia",
+    "type": "Animal",
+    "classe": "Predador",
+    "porte": "Grande",
+    "bioma": "Montanha",
+    "statusIUCN": "VU",
+    "impacto": 2,
+    "vida": null,
+    "cost": 2,
+    "rarity": "Raro",
+    "image": "/cards/animais/leopardo-das-neves.jpeg",
+    "imageAlt": "/cards/animais/leopardo-das-neves-alt.jpeg",
+    "flavor": "Alguns predadores anunciam sua chegada. Outros jamais são vistos.",
+    "entradaEmJogo": "Sacrifique 2 animais da sua Linha de Ação. Os animais sacrificados são enviados ao descarte. O Leopardo-das-neves entra na posição ocupada por um dos animais sacrificados, à sua escolha.",
+    "abilities": [
+      {
+        "name": "Passos Silenciosos",
+        "text": "Os ataques do Leopardo-das-neves ignoram a Defesa da Reserva adversária e causam dano diretamente à Vida da Reserva.",
+        "effectType": "ignoreDefense",
+        "effectTrigger": "OnAttack",
+        "effectTarget": "opponentReserve",
+        "effectValue": { "bypassDefesa": true },
+        "effectDuration": "Permanente"
+      }
+    ]
+  },
+  {
+    "id": "animal-tartaruga-verde",
+    "number": "005/012",
+    "name": "Tartaruga-verde",
+    "scientificName": "Chelonia mydas",
+    "type": "Animal",
+    "classe": "Defensor",
+    "porte": "Grande",
+    "bioma": "Oceano",
+    "statusIUCN": "EN",
+    "impacto": 2,
+    "vida": null,
+    "cost": 2,
+    "rarity": "Raro",
+    "image": "/cards/animais/tartaruga-verde.jpeg",
+    "imageAlt": "/cards/animais/tartaruga-verde-alt.jpeg",
+    "flavor": "Toda viagem termina onde a vida começou.",
+    "entradaEmJogo": "Sacrifique 2 animais da sua Linha de Ação. Os animais sacrificados são enviados ao descarte. A Tartaruga-verde entra na posição ocupada por um dos animais sacrificados, à sua escolha.",
+    "abilities": [
+      {
+        "name": "Retorno ao Mar",
+        "text": "Quando a Tartaruga-verde seria descartada por qualquer efeito, ao invés disso, devolva-a para a mão do seu proprietário.",
+        "effectType": "replaceDiscardWithBounce",
+        "effectTrigger": "OnDestroy",
+        "effectTarget": "self",
+        "effectValue": { "destination": "hand" },
+        "effectDuration": "Permanente"
+      }
+    ]
+  },
+  {
+    "id": "animal-arara-azul",
+    "number": "006/012",
+    "name": "Arara-azul",
+    "scientificName": "Anodorhynchus hyacinthinus",
+    "type": "Animal",
+    "classe": "Suporte",
+    "porte": "Médio",
+    "bioma": "Cerrado / Pantanal",
+    "statusIUCN": "VU",
+    "impacto": 2,
+    "vida": null,
+    "cost": 1,
+    "rarity": "Incomum",
+    "image": "/cards/animais/arara-azul.jpeg",
+    "imageAlt": "/cards/animais/arara-azul-alt.jpeg",
+    "flavor": "O horizonte é apenas o começo para quem nasceu para voar.",
+    "entradaEmJogo": "Sacrifique 1 animal da sua Linha de Ação. O animal sacrificado é enviado ao descarte. A Arara-azul entra na posição ocupada pelo animal sacrificado.",
+    "abilities": [
+      {
+        "name": "Asas Poderosas",
+        "text": "A Arara-azul pode se mover entre a Linha de Campo e a Linha de Ação sem consumir Ponto de Ação.",
+        "effectType": "freeMovement",
+        "effectTrigger": "OnMove",
+        "effectTarget": "self",
+        "effectValue": { "paCost": 0 },
+        "effectDuration": "Permanente"
+      }
+    ]
+  },
+  {
+    "id": "animal-lobo-guara",
+    "number": "007/012",
+    "name": "Lobo-guará",
+    "scientificName": "Chrysocyon brachyurus",
+    "type": "Animal",
+    "classe": "Predador",
+    "porte": "Médio",
+    "bioma": "Cerrado",
+    "statusIUCN": "NT",
+    "impacto": 3,
+    "vida": null,
+    "cost": 1,
+    "rarity": "Incomum",
+    "image": "/cards/animais/lobo-guara.jpeg",
+    "imageAlt": null,
+    "flavor": "Nem todo líder anda em alcateia.",
+    "entradaEmJogo": "Sacrifique 1 animal da sua Linha de Ação. O animal sacrificado é enviado ao descarte. O Lobo-guará entra na posição ocupada pelo animal sacrificado.",
+    "abilities": [
+      {
+        "name": "Lobo Solitário",
+        "text": "Enquanto o Lobo-guará for o único animal seu na Linha de Ação, ele recebe +1 de Impacto (3 → 4).",
+        "effectType": "conditionalStatBoost",
+        "effectTrigger": "OnTurnStart",
+        "effectTarget": "self",
+        "effectValue": { "condition": "aloneInLinhaDeAcao", "stat": "impacto", "amount": 1 },
+        "effectDuration": "Condicional"
+      }
+    ]
+  },
+  {
+    "id": "animal-boto-cor-de-rosa",
+    "number": "008/012",
+    "name": "Boto-cor-de-rosa",
+    "scientificName": "Inia geoffrensis",
+    "type": "Animal",
+    "classe": "Suporte",
+    "porte": "Médio",
+    "bioma": "Rios Amazônicos",
+    "statusIUCN": "EN",
+    "impacto": 2,
+    "vida": null,
+    "cost": 1,
+    "rarity": "Incomum",
+    "image": "/cards/animais/boto-cor-de-rosa.jpeg",
+    "imageAlt": "/cards/animais/boto-cor-de-rosa-alt.jpeg",
+    "flavor": "Há caminhos que só podem ser encontrados por quem sabe escutar.",
+    "entradaEmJogo": "Sacrifique 1 animal da sua Linha de Ação. O animal sacrificado é enviado ao descarte. O Boto-cor-de-rosa entra na posição ocupada pelo animal sacrificado.",
+    "abilities": [
+      {
+        "name": "Ecossonar",
+        "text": "Quando o Boto-cor-de-rosa entra em jogo, olhe as 3 cartas do topo do seu Deck Principal, reorganize-as na ordem que desejar e devolva-as ao topo do deck.",
+        "effectType": "scryTop",
+        "effectTrigger": "OnPlay",
+        "effectTarget": "ownDeckPrincipal",
+        "effectValue": { "count": 3, "action": "lookAndReorder", "destination": "top" },
+        "effectDuration": "Instantâneo"
+      }
+    ]
+  },
+  {
+    "id": "animal-mico-leao-dourado",
+    "number": "009/012",
+    "name": "Mico-leão-dourado",
+    "scientificName": "Leontopithecus rosalia",
+    "type": "Animal",
+    "classe": "Suporte",
+    "porte": "Pequeno",
+    "bioma": "Mata Atlântica",
+    "statusIUCN": "EN",
+    "impacto": 0,
+    "vida": null,
+    "cost": 0,
+    "rarity": "Comum",
+    "image": "/cards/animais/mico-leao-dourado.jpeg",
+    "imageAlt": "/cards/animais/mico-leao-dourado-alt.jpeg",
+    "flavor": "Juntos, até os menores podem mudar uma floresta.",
+    "entradaEmJogo": "Animais de Pequeno Porte não possuem custos (sacrifícios) para entrar em campo.",
+    "abilities": [
+      {
+        "name": "Chamado do Grupo",
+        "text": "Quando o Mico-leão-dourado entrar em jogo, compre 1 carta.",
+        "effectType": "drawCard",
+        "effectTrigger": "OnPlay",
+        "effectTarget": "owner",
+        "effectValue": { "count": 1, "deck": "Principal" },
+        "effectDuration": "Instantâneo"
+      }
+    ]
+  },
+  {
+    "id": "animal-axolote",
+    "number": "010/012",
+    "name": "Axolote",
+    "scientificName": "Ambystoma mexicanum",
+    "type": "Animal",
+    "classe": "Suporte",
+    "porte": "Pequeno",
+    "bioma": "Lagos e Canais de Xochimilco",
+    "statusIUCN": "CR",
+    "impacto": 0,
+    "vida": null,
+    "cost": 0,
+    "rarity": "Comum",
+    "image": "/cards/animais/axolote.jpeg",
+    "imageAlt": "/cards/animais/axolote-alt.jpeg",
+    "flavor": "Mesmo quando tudo parece perdido, a natureza ainda encontra um jeito de recomeçar.",
+    "entradaEmJogo": "Animais de Pequeno Porte não possuem custos (sacrifícios) para entrar em campo.",
+    "abilities": [
+      {
+        "name": "Fator Regenerativo",
+        "text": "No início do seu turno, se estiver na Linha de Campo, recupere 1 ponto de Vida da sua Reserva (máximo 20).",
+        "effectType": "healReserve",
+        "effectTrigger": "OnTurnStart",
+        "effectTarget": "ownReserve",
+        "effectValue": { "condition": "selfInLinhaDeCampo", "amount": 1, "stat": "Vida", "max": 20 },
+        "effectDuration": "Permanente"
+      }
+    ]
+  },
+  {
+    "id": "animal-ra-dourada-do-panama",
+    "number": "011/012",
+    "name": "Rã-dourada-do-Panamá",
+    "scientificName": "Atelopus zeteki",
+    "type": "Animal",
+    "classe": "Anfíbio",
+    "porte": "Pequeno",
+    "bioma": "Floresta Tropical",
+    "statusIUCN": "CR",
+    "impacto": 0,
+    "vida": null,
+    "cost": 0,
+    "rarity": "Comum",
+    "image": "/cards/animais/ra-dourada-do-panama.jpeg",
+    "imageAlt": null,
+    "flavor": "Nem todo brilho é um convite; às vezes, é um aviso.",
+    "entradaEmJogo": "Animais de Pequeno Porte não possuem custos (sacrifícios) para entrar em campo.",
+    "abilities": [
+      {
+        "name": "Veneno Potente",
+        "text": "Quando entrar em jogo, escolha 1 animal adversário. Enquanto a Rã-dourada-do-Panamá permanecer em jogo, esse animal recebe -1 de Impacto.",
+        "effectType": "statDebuff",
+        "effectTrigger": "OnPlay",
+        "effectTarget": "chosenOpponentAnimal",
+        "effectValue": { "stat": "impacto", "amount": -1, "linkedToSource": true },
+        "effectDuration": "EnquantoEmJogo"
+      }
+    ]
+  },
+  {
+    "id": "animal-ouricco-preto",
+    "number": "012/012",
+    "name": "Ouriço-preto",
+    "scientificName": "Chaetomys subspinosus",
+    "type": "Animal",
+    "classe": "Suporte",
+    "porte": "Pequeno",
+    "bioma": "Mata Atlântica",
+    "statusIUCN": "VU",
+    "impacto": 0,
+    "vida": null,
+    "cost": 0,
+    "rarity": "Comum",
+    "image": "/cards/animais/ouricco-preto.jpeg",
+    "imageAlt": null,
+    "flavor": "Nem todo abraço é um convite; alguns vêm cobertos de espinhos.",
+    "entradaEmJogo": "Animais de Pequeno Porte não possuem custos (sacrifícios) para entrar em campo.",
+    "abilities": [
+      {
+        "name": "Espinhos Defensivos",
+        "text": "Sempre que for descartado por qualquer efeito, descarte também 1 animal do adversário.",
+        "effectType": "retaliateDiscard",
+        "effectTrigger": "OnDiscard",
+        "effectTarget": "opponentAnimal",
+        "effectValue": { "count": 1, "chooser": "opponent" },
+        "effectDuration": "Permanente"
+      }
+    ]
+  }
+]
